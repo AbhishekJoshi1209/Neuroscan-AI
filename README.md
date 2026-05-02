@@ -1,20 +1,20 @@
-# 🧠 NeuroScan AI — Early-Stage Dementia Detection Tool
+# NeuroScan AI — Early-Stage Dementia Detection Tool
 
 An AI-powered web-based cognitive screening application that assesses memory, attention, speech, and visuospatial skills to detect early signs of cognitive decline. Features an immersive Three.js 3D brain visualization, interactive cognitive tests, risk scoring with age-adjusted baselines, and multi-language support.
 
-> ⚠️ **Disclaimer:** This tool is designed for research and educational purposes only. It is **not** a medical diagnostic device. Consult a qualified healthcare professional for clinical evaluation.
+>  **Disclaimer:** This tool is designed for research and educational purposes only. It is **not** a medical diagnostic device. Consult a qualified healthcare professional for clinical evaluation.
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎮 Interactive 3D Visualization
+###  Interactive 3D Visualization
 - Procedurally generated **particle brain** (4,000+ particles) with Three.js
 - Neural connection lines with pulsing animations
 - Bloom post-processing and mouse-reactive particles
 - Neural network visualization on results page, color-coded by risk level
 
-### 🧪 Cognitive Screening Tests
+###  Cognitive Screening Tests
 
 | Test | Domain | Method |
 |------|--------|--------|
@@ -23,27 +23,27 @@ An AI-powered web-based cognitive screening application that assesses memory, at
 | **Speech** | Verbal fluency, language processing | 60-second animal naming via Web Speech API with AI analysis |
 | **Visuospatial** | Spatial reasoning, constructional ability | Canvas-based clock drawing test (draw 11:10) |
 
-### 📊 AI Risk Scoring Engine
+###  AI Risk Scoring Engine
 - **Weighted composite scoring** across four cognitive domains
 - **Age-adjusted normative baselines** for 5 age groups (under 50 through 80+)
 - **Three risk tiers:** Low (0–20), Moderate (21–45), High (46–100)
 - **Clinical recommendations** generated per risk level
 - Historical trend tracking with visual charts
 
-### 🔐 Authentication & Security
+###  Authentication & Security
 - JWT-based stateless authentication with httpOnly cookies
 - Passwords hashed with bcrypt (12 salt rounds)
 - Parameterized SQL queries to prevent injection
 - Protected API routes with middleware guards
 
-### 🌐 Vernacular Language Support
+###  Vernacular Language Support
 - **English**, **हिन्दी (Hindi)**, **தமிழ் (Tamil)**, **తెలుగు (Telugu)**, **বাংলা (Bengali)**
 - Runtime language switching — updates all UI text dynamically
 - Speech recognition adapts to selected language
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -57,7 +57,7 @@ An AI-powered web-based cognitive screening application that assesses memory, at
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -95,7 +95,7 @@ The app will be available at:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 DTM/
@@ -144,7 +144,7 @@ DTM/
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ```sql
 users              -- User accounts with language preferences
@@ -157,7 +157,7 @@ All tables use foreign key relationships with cascade deletion. The database fil
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Authentication
 | Method | Endpoint | Description |
@@ -186,7 +186,7 @@ All tables use foreign key relationships with cascade deletion. The database fil
 
 ---
 
-## 🧮 Risk Scoring Algorithm
+## Risk Scoring Algorithm
 
 The risk engine uses a **weighted composite model**:
 
@@ -209,7 +209,7 @@ Scores are compared against **age-adjusted normative baselines**:
 
 ---
 
-## 🧾 Available Scripts
+## Available Scripts
 
 | Command | Description |
 |---------|-------------|
@@ -222,7 +222,7 @@ Scores are compared against **age-adjusted normative baselines**:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/new-test`)
@@ -232,7 +232,7 @@ Scores are compared against **age-adjusted normative baselines**:
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
